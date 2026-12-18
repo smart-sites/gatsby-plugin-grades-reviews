@@ -1,0 +1,10 @@
+{
+  "name": "grades-gatsby-fixture",
+  "private": true,
+  "description": "Uses gatsby, react and react-dom from the repository root (no install needed here).",
+  "dependencies": {
+    "gatsby": "*",
+    "react": "*",
+    "react-dom": "*"
+  }
+}

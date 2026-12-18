@@ -1,0 +1,59 @@
+{
+  "name": "gatsby-plugin-grades-reviews",
+  "version": "1.0.0",
+  "description": "Grades.com reviews for Gatsby: a GradesReviews component that shows your Google reviews and reviews from other sites with a Grades.com review widget (rating badge, carousel, grid, list, spotlight, floating badge).",
+  "main": "index.js",
+  "types": "index.d.ts",
+  "license": "MIT",
+  "author": "Grades.com <support@grades.com> (https://www.grades.com)",
+  "homepage": "https://www.grades.com/integrations",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/smart-sites/gatsby-plugin-grades-reviews.git"
+  },
+  "bugs": "https://github.com/smart-sites/gatsby-plugin-grades-reviews/issues",
+  "keywords": [
+    "gatsby",
+    "gatsby-plugin",
+    "react",
+    "grades.com",
+    "grades",
+    "reviews",
+    "google reviews",
+    "review widget",
+    "testimonials",
+    "star rating",
+    "ratings",
+    "reputation"
+  ],
+  "files": [
+    "index.js",
+    "index.d.ts",
+    "GradesReviews.js",
+    "widget.js",
+    "gatsby-ssr.js",
+    "gatsby-node.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test test/*.test.js",
+    "build:fixture": "npm run build --prefix fixture"
+  },
+  "peerDependencies": {
+    "gatsby": ">=4.0.0",
+    "react": ">=16.8.0"
+  },
+  "devDependencies": {
+    "jsdom": "^26.1.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "publishConfig": {
+    "access": "public",
+    "provenance": true
+  }
+}
